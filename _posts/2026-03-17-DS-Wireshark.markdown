@@ -30,7 +30,7 @@ header:
          style="width: 100%; height: auto; display: block; margin: 0;">
   </a>
   <figcaption>
-    My Setup.
+    Fig 01. / My Setup.
   </figcaption>
 </figure>
 
@@ -46,7 +46,7 @@ I wanted to backup the game data from my MicroSD card on my 3DS to my PC. The 3D
          style="width: 100%; height: auto; display: block; margin: 0;">
   </a>
   <figcaption>
-    File Transfer Application.
+    Fig 02. / File Transfer Application.
   </figcaption>
 </figure>
 
@@ -67,7 +67,7 @@ The network protocol might be blocked or unsupported. A quick search showed that
          style="width: 100%; height: auto; display: block; margin: 0;">
   </a>
   <figcaption>
-    Enabling SMBv1.
+    Fig 03. / Enabling SMBv1.
   </figcaption>
 </figure>
 
@@ -83,7 +83,7 @@ I decided to test with an alternative router instead of using the router from my
          style="width: 100%; height: auto; display: block; margin: 0;">
   </a>
   <figcaption>
-    Application Success.
+    Fig 04. / Application Success.
   </figcaption>
 </figure>
 
@@ -99,7 +99,7 @@ I captured the traffic in _Wireshark_ from both routers and compared them agains
          style="width: 100%; height: auto; display: block; margin: 0;">
   </a>
   <figcaption>
-    Comparing the captures.
+    Fig 05. / Comparing the captures.
   </figcaption>
 </figure>
 
@@ -113,7 +113,7 @@ I reviewed the settings in my ISPs router and it turned out _IGMPv1_ and _IGMPv2
          style="width: 100%; height: auto; display: block; margin: 0;">
   </a>
   <figcaption>
-    Reviewing the ISPs router settings and then testing the application.
+    Fig 06. / Reviewing the ISPs router settings and then testing the application.
   </figcaption>
 </figure>
 
