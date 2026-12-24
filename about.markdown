@@ -24,7 +24,7 @@ After high school, I decided to pursue a *Bachelor of Science in Information Tec
 
 During my studies, I had the opportunity to oversee the computer lab at my school, which gave me valuable access to network equipment and allowed me to further develop my practical networking skills.
 
-### Service Desk at DirecTV ###
+### 📡 Service Desk at DirecTV 🛰️ ###
 My IT career began as a Service Desk Coordinator, where I served as the primary point of contact for day-to-day IT operations at DirecTV. 
 
 Before I joined, the onsite IT team included a range of specialized roles. As the business scaled back due to budget constraints and other organizational factors, the onsite team was reduced. That meant I had the opportunity to take on a wider range of responsibilities and wear several different hats. 
@@ -34,8 +34,8 @@ I wouldn’t describe myself as a one-person IT department, my regional team mem
 That experience taught me how to manage competing priorities, communicate with people at different technical levels, and stay resourceful in a changing environment.
 
 
-### Support Engineer at Liberty Caribbean ###
-Fast-forward to current day. I provide support for business-to-business customers for one of the major Internet Service 
+### 🌐 Support Engineer at Liberty Caribbean 🌐 ###
+Fast-forward to current day. I provide support for business-to-business customers for one of the major Internet Service Providers in the Caribbean.
 
 ## Personal Life ##
 When I'm not working or studying I enjoy gaming, reading and homelabbing. I am also a world class egg farmer. :egg:
