@@ -11,26 +11,34 @@ toc_icon: "list"
 
 ## The Mission ##
 
-I relish the challenge of diagnosing complex network issues and finding practical solutions that keep systems running smoothly. My interests lie at the intersection of networking and developer operations. As I continue to grow in my career, I'm focused on strengthening my NetDevOps skills by combining traditional networking knowledge with modern automation and infrastructure practices.
+***Build scalable and secure infrastructure that meets today's demands while anticipating tomorrow's challenges.***
+
+***Maintain high performance and availability by combining traditional networking knowledge with modern automation and infrastructure practices.***
 
 ## Professional History ##
-I first got my feet wet in technology by building my own high-end PC for ***“productivity”***, guided by YouTube tutorials. Around the same time, I joined my high school’s Technology Squad, where I gained hands-on experience with fundamental IT and system administration tasks. My responsibilities included deploying disk images using Norton Ghost, performing hardware upgrades, and practicing proper cable management.
+I first got my feet wet in technology by building my own high-end PC for ***“productivity”***, guided by YouTube tutorials. 
 
-After high school, I decided to pursue a Bachelor of Science in Information Technology, specializing in Network Communication. My degree is currently in progress, with my final project underway. During my studies, I had the opportunity to oversee the computer lab at my school, which gave me valuable access to network equipment and allowed me to further develop my practical networking skills.
+Around the same time, I joined my high school’s Technology Squad, where I gained hands-on experience with fundamental IT and system administration tasks like deploying disk images and performing hardware upgrades.
+
+After high school, I decided to pursue a *Bachelor of Science in Information Technology, specializing in Network Communication*. My degree is currently in progress, with my final project underway. 
+
+During my studies, I had the opportunity to oversee the computer lab at my school, which gave me valuable access to network equipment and allowed me to further develop my practical networking skills.
 
 ### Service Desk at DirecTV ###
-My IT career began as a Service Desk Coordinator, where I served as the primary point of contact for day-to-day IT operations at DirecTV. Before I joined, the onsite IT team included a range of specialized roles, such as System Administrator, Network Administrator, and Application Support Specialist. As the business scaled back due to budget constraints and other organizational factors, the onsite team was reduced.
+My IT career began as a Service Desk Coordinator, where I served as the primary point of contact for day-to-day IT operations at DirecTV. 
 
-That meant I had the opportunity to take on a wider range of responsibilities and wear several different hats. I wouldn’t describe myself as a one-person IT department, because I wasn’t—the regional teams were still there to provide support where needed. But being the only operational IT staff member onsite required me to be adaptable, take ownership, and work closely with both employees and remote IT teams to maintain day-to-day efficiency.
+Before I joined, the onsite IT team included a range of specialized roles. As the business scaled back due to budget constraints and other organizational factors, the onsite team was reduced. That meant I had the opportunity to take on a wider range of responsibilities and wear several different hats. 
 
-That experience taught me how to manage competing priorities, communicate with people at different technical levels, and stay resourceful in a changing environment. It also gave me a strong foundation in IT operations and shaped the way I approach problem-solving and support today.
+I wouldn’t describe myself as a one-person IT department, my regional team members were still there to provide support when it was needed. But being the only operational IT staff member onsite required me to be adaptable, take ownership, and work closely with both employees and remote IT teams to maintain day-to-day efficiency.
+
+That experience taught me how to manage competing priorities, communicate with people at different technical levels, and stay resourceful in a changing environment.
 
 
 ### Support Engineer at Liberty Caribbean ###
-Fast-forward to current day.
+Fast-forward to current day. I provide support for business-to-business customers for one of the major Internet Service 
 
 ## Personal Life ##
-When I'm not working or studying I enjoy gaming, reading and homelabbing.
+When I'm not working or studying I enjoy gaming, reading and homelabbing. I am also a world class egg farmer. :egg:
 
 Gaming has always been a significant part of my life and has greatly influenced the career path I've chosen. It sparked my interest in technology, problem-solving, and how complex systems work. I'm particularly drawn to story-driven science fiction games such as BioShock and Prey (2017), which combine immersive worlds with innovative storytelling and thought-provoking themes. I used to collect physical games and still appreciate them as collectibles, even as the industry continues to shift toward digital distribution.
 
