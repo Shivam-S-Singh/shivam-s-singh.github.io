@@ -35,7 +35,16 @@ That experience taught me how to manage competing priorities, communicate with p
 
 
 ### 🌐 Support Engineer at Liberty Caribbean 🌐 ###
-Fast-forward to current day. I provide support for business-to-business customers for one of the major Internet Service Providers in the Caribbean.
+I currently provide technical support for managed services delivered to business-to-business (B2B) customers at one of the Caribbean's major Internet Service Providers (ISPs).
+
+My role involves supporting organizations across both the public and private sectors, including clients in the hospitality, healthcare, insurance, restaurant, and other commercial industries.
+
+A significant portion of my work focuses on troubleshooting enterprise connectivity services, particularly Metro Ethernet and Dedicated Internet Access (DIA) services delivered over MPLS-based network infrastructure.
+
+For fully managed customers, my responsibilities extend beyond the service provider's network to include troubleshooting and supporting customer-side Local Area Networks (LANs). This involves investigating connectivity issues across both the provider and customer environments to identify faults, restore services, and maintain network availability.
+
+Managed support is also provided for services such as Wifi, Security and something something.
+
 
 ## Personal Life ##
 When I'm not working or studying I enjoy gaming, reading and homelabbing. I am also a world class egg farmer. :egg:
