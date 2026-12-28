@@ -29,7 +29,7 @@ My IT career began as a Service Desk Coordinator, where I served as the primary 
 
 Before I joined, the onsite IT team included a range of specialized roles. As the business scaled back due to budget constraints and other organizational factors, the onsite team was reduced. That meant I had the opportunity to take on a wider range of responsibilities and wear several different hats. 
 
-I wouldn’t describe myself as a one-person IT department, my regional team members were still there to provide support when it was needed. But being the only operational IT staff member onsite required me to be adaptable, take ownership, and work closely with both employees and remote IT teams to maintain day-to-day efficiency.
+I wouldn’t describe myself as a one-person IT department but being the only operational IT staff member onsite required me to be adaptable, take ownership, and work closely with both employees and remote IT teams to maintain day-to-day efficiency.
 
 That experience taught me how to manage competing priorities, communicate with people at different technical levels, and stay resourceful in a changing environment.
 
