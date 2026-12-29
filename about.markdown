@@ -7,6 +7,7 @@ title: Hello There! I'm Shivam Singh
 toc: true
 toc_label: "Table of Contents"
 toc_icon: "list"
+toc_sticky: true
 ---
 
 ## The Mission ##

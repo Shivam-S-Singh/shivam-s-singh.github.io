@@ -1,3 +1,8 @@
+
+/* =========================================
+   AUTHOR PROFILE AND FOOTER LINKS
+   ========================================= */
+
 .author__urls.social-icons a,
 .author__urls.social-icons a:visited,
 .page__footer a,
@@ -6,27 +11,39 @@
     font-weight: 700;
 }
 
+h3.author__name {
+    color: #001933;
+}
+
+
+/* =========================================
+   STICKY SIDEBARS - DESKTOP
+   ========================================= */
+
 @media only screen and (min-width: 900px) {
+
+    /* General sticky elements */
     .sticky {
         top: 4em;
     }
+
+    /* Keep masthead at the very top */
     .masthead.sticky {
         top: 0;
     }
 
-    h3.author__name {
-    color: #001933
+    /* Sticky sidebar positioning */
+    .sidebar.sticky {
+        position: -webkit-sticky;
+        position: sticky;
+        top: 4em;
+
+        align-self: start;
+
+        max-height: calc(100vh - 5em);
+        overflow-y: auto;
     }
 
-    .sidebar.sticky {
-        background-color: #e2f8ff;
-        padding: 1em;
-        max-height: 100%;
-        height: 100%;
-        position: absolute;
-        top: 0;
-        left: 0em;
-        bottom: 0;
-    }
     
+
 }
