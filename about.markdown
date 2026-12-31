@@ -1,12 +1,10 @@
 ---
 layout: single
+classes: wide
 permalink: /about/
 author: Shivam Singh
 author_profile: true
 title: Hello There! I'm Shivam Singh
-toc: true
-toc_label: "Table of Contents"
-toc_icon: "list"
 ---
 
 ## The Mission ##
