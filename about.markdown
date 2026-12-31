@@ -7,14 +7,11 @@ title: Hello There! I'm Shivam Singh
 toc: true
 toc_label: "Table of Contents"
 toc_icon: "list"
-toc_sticky: true
 ---
 
 ## The Mission ##
 
 ***Build scalable and secure infrastructure that meets today's demands while anticipating tomorrow's challenges.***
-
-***Maintain high performance and availability by combining traditional networking knowledge with modern automation and infrastructure practices.***
 
 ## Professional History ##
 I first got my feet wet in technology by building my own high-end PC for ***“productivity”***, guided by YouTube tutorials. 

@@ -1,5 +1,11 @@
+
+/* =========================================
+   MASTHEAD - STATIC POSITIONING
+   ========================================= */
+
+/* Masthead gradient */
 .masthead {
-     background:
+    background:
         linear-gradient(
             to bottom,
             #374C5A 0%,
@@ -20,7 +26,16 @@
             #F6E7C8 80%,
             #F6E7C8 100%
         );
+
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 1000;
 }
+
+
+/* =========================================
+   SITE NAVIGATION
+   ========================================= */
 
 #site-nav {
     background-color: #F1E9D6;
@@ -28,16 +43,9 @@
     padding: 17px;
 }
 
-
 #site-nav a,
 #site-nav a:visited {
     color: #374C5A;
-}
-
-#site-nav a,
-#site-nav a:visited {
-
     font-family: "Bitter", serif;
     font-weight: 600;
-    
 }
