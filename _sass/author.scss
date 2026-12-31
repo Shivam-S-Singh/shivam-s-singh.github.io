@@ -1,8 +1,26 @@
-
 /* =========================================
-   AUTHOR PROFILE AND FOOTER LINKS
+   FULL AUTHOR PROFILE BACKGROUND
    ========================================= */
 
+/* Main author profile container */
+.sidebar {
+    background-color: #bbe9ee !important;
+    border-right: 2px solid #a8dce2;
+    margin-left: -33px;
+    padding-left: 33px;
+    padding-right: 20px;
+    border-radius: 0 20px 20px 0 !important;
+}
+
+/* Individual author sections */
+.author__avatar,
+.author__content,
+.author__urls-wrapper,
+.author__urls {
+    background-color: transparent !important;
+}
+
+/* Author profile links */
 .author__urls.social-icons a,
 .author__urls.social-icons a:visited,
 .page__footer a,
@@ -13,37 +31,4 @@
 
 h3.author__name {
     color: #001933;
-}
-
-
-/* =========================================
-   STICKY SIDEBARS - DESKTOP
-   ========================================= */
-
-@media only screen and (min-width: 900px) {
-
-    /* General sticky elements */
-    .sticky {
-        top: 4em;
-    }
-
-    /* Keep masthead at the very top */
-    .masthead.sticky {
-        top: 0;
-    }
-
-    /* Sticky sidebar positioning */
-    .sidebar.sticky {
-        position: -webkit-sticky;
-        position: sticky;
-        top: 4em;
-
-        align-self: start;
-
-        max-height: calc(100vh - 5em);
-        overflow-y: auto;
-    }
-
-    
-
 }
