@@ -53,3 +53,21 @@
     transform: translateY(-8px);
     box-shadow: 0 10px 24px rgba(0,0,0,.08);
 }
+
+/* =========================================
+   BLOG SUMMARIES - MOBILE DISPLAY
+   ========================================= */
+
+@media only screen and (max-width: 768px) {
+
+    .archive__item-excerpt {
+        display: block !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+    }
+
+    .archive__item-excerpt p {
+        display: block !important;
+    }
+
+}
