@@ -1,3 +1,4 @@
+
 /* =========================================
    FULL AUTHOR PROFILE BACKGROUND
    ========================================= */
@@ -12,16 +13,18 @@
     border-radius: 20px !important;
 }
 
+
+/* =========================================
+   STICKY AUTHOR PROFILE
+   ========================================= */
+
 @media only screen and (min-width: 900px) {
 
     .sidebar.sticky {
         position: -webkit-sticky;
         position: sticky;
-
         top: 130px;
-
         align-self: start;
-
         max-height: calc(100vh - 145px);
         overflow-y: auto;
     }
@@ -29,8 +32,10 @@
 }
 
 
+/* =========================================
+   INDIVIDUAL AUTHOR SECTIONS
+   ========================================= */
 
-/* Individual author sections */
 .author__avatar,
 .author__content,
 .author__urls-wrapper,
@@ -38,7 +43,11 @@
     background-color: transparent !important;
 }
 
-/* Author profile links */
+
+/* =========================================
+   AUTHOR PROFILE LINKS
+   ========================================= */
+
 .author__urls.social-icons a,
 .author__urls.social-icons a:visited,
 .page__footer a,
@@ -67,6 +76,43 @@ h3.author__name {
         box-sizing: border-box;
 
         border-radius: 20px !important;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE SOCIAL LINKS DROPDOWN
+   ========================================= */
+
+@media only screen and (max-width: 899px) {
+
+    .author__urls-wrapper {
+        position: relative;
+        z-index: 100;
+    }
+
+    .author__urls-wrapper .author__urls {
+        background-color: #bbe9ee !important;
+
+        border: 2px solid #a8dce2;
+        border-radius: 12px;
+
+        padding: 12px !important;
+
+        opacity: 1 !important;
+        z-index: 101;
+    }
+
+    .author__urls li,
+    .author__urls li a {
+        background-color: transparent !important;
+    }
+
+    .author__urls a,
+    .author__urls a:visited {
+        color: #103966 !important;
+        font-weight: 700;
     }
 
 }
