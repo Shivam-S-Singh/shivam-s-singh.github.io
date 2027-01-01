@@ -7,4 +7,9 @@ classes: wide
 show_excerpts: true
 entries_layout: grid
 ---
-This site showcases a collection of projects, articles, and experiences that reflect my journey in technology. Below showcases the work I’m most proud of. 
+
+### Network Engineer | DevOps Engineer ###
+
+*I make computers talk to each other. And I make sure they never stop talking.*
+
+This is a collection of projects and experiences that reflect my journey in technology. Below showcases the work I’m most proud of. 
