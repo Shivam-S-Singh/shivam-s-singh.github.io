@@ -5,5 +5,5 @@ author: Shivam Singh
 author_profile: true
 classes: wide
 ---
-Below showcases projects and labs that I have completed for either work, school, certifications or just for fun.
-They have all been categorized below. Please feel free to reach out if you would like to collaborate or talk about one of my projects.
+
+Explore a collection of projects and hands-on labs I've completed through professional work, academic studies, certification pursuits, and personal interests.

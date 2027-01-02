@@ -6,4 +6,4 @@ author_profile: true
 classes: wide
 ---
 
-Please have a look at my technical writeups below.
+The articles below offer insights into experiences from both my personal and professional life.
