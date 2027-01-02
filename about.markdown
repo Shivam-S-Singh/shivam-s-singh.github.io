@@ -11,6 +11,8 @@ title: Hello There! I'm Shivam Singh
 
 ***Build scalable and secure infrastructure that meets today's demands while anticipating tomorrow's challenges.***
 
+Applying traditional networking principles while embracing emerging technologies and practices such as automation, cloud computing, and infrastructure-as-code.
+
 ## Professional History ##
 I first got my feet wet in technology by building my own high-end PC for ***“productivity”***, guided by YouTube tutorials. 
 
